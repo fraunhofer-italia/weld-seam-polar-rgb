@@ -1,0 +1,6 @@
+{
+ "direction": 1,
+ "offset_deg": null,
+ "method": "LCD phone screen (linearly polarized) under the polarization camera, AoLP mode of the camera software; phone rotated 20.8 deg counter-clockwise on the screen (Hough transform on the phone edges), mean hue in the central half of the screen 356-360 -> 42-44 deg (+44 to +47, ratio 2.1-2.2 hue/angle). Offset not measured: mirrors are not applied to the AoLP.",
+ "date": "2026-12-15"
+}

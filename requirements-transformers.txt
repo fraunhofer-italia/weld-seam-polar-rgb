@@ -1,0 +1,10 @@
+# RF-DETR and Mask2Former training, and the predictions of all models
+# (scripts/eval/predict.py). Python 3.11, CUDA 12.4.
+torch==2.6.0
+torchvision==0.21.0
+rfdetr==1.8.3
+transformers==5.12.1
+ultralytics==8.3.141
+pycocotools==2.0.11
+opencv-python-headless==4.10.0.84  # the controlled RGB set was augmented with OpenCV 4.10.0
+pillow

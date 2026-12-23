@@ -1,0 +1,12 @@
+# Dataset building, YOLO training and metrics (Python 3.11, CUDA 12.4).
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.3.141
+opencv-contrib-python==5.0.0.93    # cv2.ximgproc (centerline metrics); the PolarSens and
+                                   # industrial RGB sets were augmented with OpenCV 5.0.0
+pycocotools==2.0.11
+numpy
+pandas
+matplotlib
+pyyaml
+pillow
